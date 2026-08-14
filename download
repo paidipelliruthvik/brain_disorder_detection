@@ -1,0 +1,13 @@
+# Data and trained models (too large / not for version control)
+data/yes/
+data/no/
+saved_model/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# OS
+.DS_Store
